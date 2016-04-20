@@ -8,4 +8,6 @@ The governance structure uses Gerrit and assigns users different roles. Users ar
 
 The community has a code of conduct which wants the community to be courteous and polite to fellow members, respect other people, no use of foul language or swearing, be helpful and patient with new people, stay calm and do not let emotions get out of control, and keep it legal by not violating copyright laws. People should also do a thorough search to make sure questions are not repeated or already answered. Some guidelines for mailing list is to keep it short and use proper posting style with no HTML or Rich Text. Zephyr has a 3 strike method that does not look to punish people but to ensure that the community maintains pleasant users will be banned after 3 occurrences. The first is a public reminder, second is a private message, and the last occurrence can result in account deletion or even banning.
 
+Zephyr project is completely open source from front to back and is evolving with the help of the entire community. The success and growth of the project is fully dependent on how much the community contributes. It is an awesome idea with a welcoming community that encourages people to get involved. 
+
 
